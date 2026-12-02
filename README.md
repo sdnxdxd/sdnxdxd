@@ -1,25 +1,34 @@
-¡Hola! Soy Santiago 👋
-Estudiante de Ingeniería en Informática (UADE) · Técnico en Computación · Docente
+# Santiago | Software Development & Automation
 
-Me interesa construir software útil y aprender trabajando con equipos de desarrollo. Estoy buscando mi primera oportunidad profesional en Backend / Full Stack, y también considero posiciones Trainee, Junior, pasantías, QA, automatización y datos.
+**Estudiante de Ingeniería Informática (UADE) · Técnico en Computación · Docente**
 
-Actualmente estudio Ingeniería en Informática en UADE (29 materias aprobadas, según mi último registro). Mis proyectos combinan APIs, aplicaciones móviles, bases de datos, automatización y pruebas.
-Tecnologías con las que trabajé
-- Backend: Java 17, Spring Boot, APIs REST, Node.js, Express, Python.
-- Datos: SQL, PostgreSQL, MySQL, MongoDB.
-- Frontend y mobile: React, React Native, Expo, JavaScript, TypeScript.
-- Trabajo en equipo: Git, GitHub, pull requests, documentación, Scrum y testing.
-No todas las tecnologías tienen el mismo nivel de dominio; los repositorios permiten consultar la evidencia de cada experiencia.
-Proyectos para conocer mi trabajo
-Rentas, Deudas y Tributos — proyecto grupal
-Participación en un sistema con Java 17, Spring Boot, PostgreSQL, Flyway y APIs REST, junto con tareas de validación, testing e integración. Ver pull requests asociados a mi usuario.
-EliteBid — plataforma de subastas
-Proyecto académico con React Native, Expo, Node.js y base de datos, con flujos de autenticación, subastas, pujas y consultas a una API.
-Cálculo Mental — app móvil offline
-Proyecto personal con TypeScript, React Native y Expo. Cuatro modos de juego, ajuste de dificultad, temporizadores, historial y estadísticas almacenadas localmente.
-Además del código
-Trabajo como docente de Gestión de los Procesos Productivos. Esa experiencia me ayuda a explicar conceptos técnicos, preparar documentación, organizar tareas y comunicarme con distintos públicos.
-Contacto
-- LinkedIn
-- GitHub
-Disponible para oportunidades Junior, Trainee y pasantías.
+Busco mi primera oportunidad profesional en tecnología: Backend, Full Stack, QA, automatización, soporte o datos. Me interesa desarrollar soluciones útiles, trabajar en equipo y aprender con proyectos reales.
+
+## Proyectos seleccionados
+
+| Proyecto | Tecnologías | Evidencia |
+| --- | --- | --- |
+| EliteBid — plataforma de subastas (académico) | React Native, Expo, Node.js, MySQL | [Repositorio](https://github.com/sdnxdxd/EliteBid) |
+| Cálculo Mental — juego móvil offline (personal) | React Native, Expo, TypeScript, AsyncStorage | [Repositorio](https://github.com/sdnxdxd/mental-math-game) |
+| Rentas, Deudas y Tributos (grupal) | Java 17, Spring Boot, PostgreSQL, Flyway | Participación en APIs, validación, integración y testing; evidencia pública pendiente de revisión |
+
+## Tecnologías con las que trabajé
+
+- **Backend:** Java, Spring Boot, REST APIs, Node.js, Express, Python.
+- **Frontend y mobile:** React, React Native, Expo, JavaScript, TypeScript.
+- **Datos:** SQL, PostgreSQL, MySQL, MongoDB.
+- **Colaboración:** Git, GitHub, Scrum, documentación, testing y pull requests.
+
+El nivel de dominio varía según la tecnología. Los repositorios muestran evidencia de mi experiencia.
+
+## Portfolio
+
+[Ver código del portfolio web bilingüe](docs/index.html). La publicación online todavía está pendiente.
+
+## English
+
+Computer Engineering student at UADE, computer technician and Production Process Management teacher. I am seeking my first IT opportunity, including junior, trainee and internship roles. My interests include backend and full-stack development, automation, testing, support and data. My projects combine mobile apps, REST APIs and databases.
+
+I value clear documentation, collaboration and practical problem-solving.
+
+[GitHub profile](https://github.com/sdnxdxd)
